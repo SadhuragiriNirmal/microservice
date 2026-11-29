@@ -3,6 +3,9 @@ spring:
     name: order-service 
   config:
     import: "configserver:http://localhost:8888"
+  cloud:
+    bus:
+      enabled: true
   security:
     oauth2:
       resourceserver:
