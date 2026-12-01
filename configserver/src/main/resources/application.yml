@@ -37,3 +37,9 @@ eureka:
     statusPageUrlPath: /admin/info
     healthCheckUrlPath: /admin/health
 
+encrypt:
+  key-store:
+    location: "${ENCRYPT_KEYSTORE_LOCATION}"
+    password: "${ENCRYPT_KEYSTORE_PASSWORD}"
+    alias: configserver-key
+    secret: "${ENCRYPT_KEY_PASSWORD}"
