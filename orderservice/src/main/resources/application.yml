@@ -10,7 +10,7 @@ spring:
     oauth2:
       resourceserver:
         jwt:
-          jwk-set-uri: http://localhost:9090/realms/keni/protocol/openid-connect/certs
+          jwk-set-uri: http://localhost:9090/realms/microservice-demo-relam/protocol/openid-connect/certs
   datasource:
     username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
